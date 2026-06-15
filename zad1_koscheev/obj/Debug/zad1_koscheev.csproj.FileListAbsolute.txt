@@ -1,0 +1,7 @@
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\bin\Debug\zad1_koscheev.exe.config
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\bin\Debug\zad1_koscheev.exe
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\bin\Debug\zad1_koscheev.pdb
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\obj\Debug\zad1_koscheev.csproj.AssemblyReference.cache
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\obj\Debug\zad1_koscheev.csproj.CoreCompileInputs.cache
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\obj\Debug\zad1_koscheev.exe
+C:\Users\305-1\Desktop\up_koscheev\zad1_koscheev\obj\Debug\zad1_koscheev.pdb
